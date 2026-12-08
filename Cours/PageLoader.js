@@ -285,21 +285,24 @@ function SetDefinition(data, parent)
 	if (count == 0) return;
 	
 	let holder;
+	
+	let content = document.createElement("div");
+	content.classList.add("definition");
+	parent.appendChild(content);
+
+	let div_title = document.createElement("div");
+	div_title.innerHTML = "<b><u>Définition" + (count == 1 ? "" : "s") + " :</u></b><br>";
+	content.appendChild(div_title);
+
 	if (count == 1)
 	{
 		holder = document.createElement("div");
-		holder.classList.add("definition");
-		parent.appendChild(holder);
 	}
 	else if (count > 1)
 	{
-		let content = document.createElement("div");
-		content.classList.add("definition");
-		parent.appendChild(content);
-
 		holder = document.createElement("ul");
-		content.appendChild(holder);
 	}
+	content.appendChild(holder);
 
 	if (data.hasOwnProperty("style"))
 		holder.style.cssText = data.style;
@@ -336,13 +339,12 @@ function SetPropriete(data, parent)
 	if (count == 1)
 	{
 		holder = document.createElement("div");
-		content.appendChild(holder);
 	}
 	else if (count > 1)
 	{
 		holder = document.createElement("ul");
-		content.appendChild(holder);
 	}
+	content.appendChild(holder);
 
 	if (data.hasOwnProperty("style"))
 		holder.style.cssText = data.style;
