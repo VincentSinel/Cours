@@ -34,11 +34,11 @@
 					"type": "title",
 					"name": "Cercle",
 					"content": [
-						{"type": "definition", "source": [{"name": "cercle", "indexes": [0]}]},
+						{"type": "definition", "source": [{"name": "périmètre", "indexes": [2]}]},
 						{"type": "exemple", "source": [{"name": "périmètre", "indexes": [1]}]}
 					]
 				}
 			]
-		}
+		} 
 	]
 }

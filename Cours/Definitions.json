@@ -1353,7 +1353,7 @@
 	},"périmètre": {
 		"tags": [],
 		"definitions": [
-			" Le <span class=\"CRed\">périmètre</span> d'une figure plane est la <b>longueur</b> du contour de celle-ci. (On le note souvent $\\mathscr{P}$)",
+			"Le <span class=\"CRed\">périmètre</span> d'une figure plane est la <b>longueur</b> du contour de celle-ci. (On le note souvent $\\mathscr{P}$)",
 			"Le périmètre d'un polygone est égal à la somme de la longueur de tous ses côtés.",
 			"Le périmètre d'un cercle est égal au produit de son diamètre par le nombre <span class=\"CRed\">π</span> (pi)"
 		],
